@@ -12,5 +12,6 @@
 |`standard/shared/ui.md`|웹페이지, 앱, 대시보드 같은 화면을 만들거나 고칠 때|
 |`standard/shared/evaluation.md`|사람이 프로젝트 평가를 요청할 때|
 |`standard/(작업)/`|그 작업을 할 때|
+|`docs/shared/decisions.md`, `docs/(작업)/decisions.md`|이미 정한 것을 바꾸거나 새로 정하기 전에|
 |`knowledge/shared/`, `knowledge/(작업)/`|작업을 시작할 때. 파일 이름을 보고 필요한 것만|
 |`handoff/(작업)/`|그 작업을 이어받을 때|
