@@ -6,6 +6,7 @@
 |---|---|
 |`PROJECT.md`|항상, 가장 먼저|
 |`standard/shared/core.md`|항상|
+|`standard/shared/orchestration.md`|여러 갈래로 나눌 수 있거나 규모가 큰 작업을 시작할 때|
 |`standard/shared/writing.md`|사람이 읽는 글을 쓸 때|
 |`standard/shared/proofreading.md`|사람이 글을 엄격하게 검토하거나 철저하게 고치라고 지시할 때만|
 |`standard/shared/testing.md`|`src/`의 코드를 만들거나 고칠 때|
