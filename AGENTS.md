@@ -5,7 +5,7 @@
 |문서|읽을 때|
 |---|---|
 |`PROJECT.md`|항상, 가장 먼저|
-|`standard/core.md`|항상|
+|`standard/shared/core.md`|항상|
 |`standard/shared/writing.md`|사람이 읽는 글을 쓸 때|
 |`standard/shared/proofreading.md`|사람이 글을 엄격하게 검토하거나 철저하게 고치라고 지시할 때만|
 |`standard/shared/testing.md`|`src/`의 코드를 만들거나 고칠 때|
