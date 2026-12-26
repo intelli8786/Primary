@@ -16,3 +16,4 @@
 |`docs/shared/decisions.md`, `docs/(작업)/decisions.md`|이미 정한 것을 바꾸거나 새로 정하기 전에|
 |`knowledge/shared/`, `knowledge/(작업)/`|작업을 시작할 때. 파일 이름을 보고 필요한 것만|
 |`handoff/(작업)/`|그 작업을 이어받을 때|
+|`(작업 종류)/(작업)/bible.md`|그 작업을 운영할 때 가장 먼저|
